@@ -103,7 +103,7 @@ Needs: Node 26.13.1 or newer, pnpm, a Valyd account, and the Valyd app on the ph
 **1. Get the code and build dsh** (the build takes a while):
 
 ```sh
-git clone -b valyd-approval https://github.com/alihassan-4dev/deepseek-harness.git
+git clone https://github.com/alihassan-4dev/deepseek-harness.git
 cd deepseek-harness
 pnpm install
 pnpm run build:artifacts          # on a PC with 8 GB of RAM: add --serial
