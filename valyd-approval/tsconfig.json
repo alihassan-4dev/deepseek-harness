@@ -1,0 +1,71 @@
+{
+  "compilerOptions": {
+    "target": "es2024",
+    "lib": [
+      "es2024"
+    ],
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "strict": true,
+    "exactOptionalPropertyTypes": true,
+    "noUncheckedIndexedAccess": true,
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "types": [
+      "node"
+    ],
+    "paths": {
+      "@deepseek-ai/cordis": [
+        "../vendor/cordis/lib/types/index.d.ts"
+      ],
+      "@deepseek-ai/dsh-tools": [
+        "../packages/core/tools/lib/types/index.d.ts"
+      ],
+      "@deepseek-ai/dsh-tool-testkit": [
+        "../packages/test-support/tool-testkit/lib/types/index.d.ts"
+      ],
+      "@deepseek-ai/dsh-tool-registry-native": [
+        "../packages/core/tool-registry-native/lib/types/index.d.ts"
+      ],
+      "@deepseek-ai/dsh-brand": [
+        "../packages/util/brand/lib/types/index.d.ts"
+      ],
+      "@deepseek-ai/dsh-llm": [
+        "../packages/llm/llm/lib/types/index.d.ts"
+      ],
+      "@deepseek-ai/dsh-session": [
+        "../packages/core/session/lib/types/index.d.ts"
+      ],
+      "@deepseek-ai/dsh-session-store": [
+        "../packages/core/session-store/lib/types/index.d.ts"
+      ],
+      "@deepseek-ai/dsh-session-data-persisted": [
+        "../packages/session/session-data-persisted/lib/types/index.d.ts"
+      ],
+      "@deepseek-ai/dsh-agent-loop-testkit": [
+        "../packages/test-support/agent-loop-testkit/lib/types/index.d.ts"
+      ],
+      "@deepseek-ai/dsh-session-projection": [
+        "../packages/session/session-projection/lib/types/index.d.ts"
+      ],
+      "@deepseek-ai/dsh-system-prompt": [
+        "../packages/core/system-prompt/lib/types/index.d.ts"
+      ],
+      "@deepseek-ai/dsh-agent": [
+        "../packages/core/agent/lib/types/index.d.ts"
+      ],
+      "@deepseek-ai/dsh-agent-loop": [
+        "../packages/core/agent-loop/lib/types/index.d.ts"
+      ],
+      "@deepseek-ai/dsh-user-approval": [
+        "../packages/interaction/user-approval/lib/types/index.d.ts"
+      ]
+    }
+  },
+  "include": [
+    "src",
+    "tests",
+    "vitest.config.ts"
+  ]
+}

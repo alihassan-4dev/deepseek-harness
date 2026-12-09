@@ -1,0 +1,11 @@
+# Bundle patch: dsh applies this when the package is installed into a profile
+# (dsh plugin --profile web add link:<this folder>).
+- insert:
+    - id: valyd-approval
+      name: '@local/dsh-valyd-approval'
+      config:
+        source: dsh-mcp                # dsh's MCP manager signs in to Valyd ("Connect Valyd" on the Plugins page)
+        pollIntervalMs: 2000           # check the phone's answer every 2 s
+        timeoutMs: 300000              # give up (= rejected) after 5 min
+        unmarked: valyd                # sandbox escalations also need a face scan ('next' = normal click card)
+        # safeTools: [...]             # tools that run WITHOUT a face scan (default list: src/policy.ts)

@@ -1,0 +1,4 @@
+# Local only: personal resume notes and scratch files.
+node_modules/
+RESUME-NOTES.*
+.tmp-*

@@ -1,0 +1,19 @@
+{
+  "name": "@local/dsh-valyd-approval",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Valyd face-scan approvals for dsh: risky tool calls and sandbox escalations are approved on the user's phone instead of a click.",
+  "type": "module",
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["src", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md"],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
